@@ -104,6 +104,7 @@ export default function PrivacyPolicy() {
           </h1>
           <p className="text-ink-muted">App policy and website analytics: 7 November 2026</p>
           <p className="text-ink-muted">YouTube publishing disclosure effective 25 November 2026</p>
+          <p className="text-ink-muted">App analytics disclosure added 3 December 2026</p>
         </div>
 
         {/* ━━━ Summary ━━━ */}
@@ -128,7 +129,7 @@ export default function PrivacyPolicy() {
               identifier.
             </li>
             <li>
-              You can delete everything from inside the app, or from{" "}
+              You can delete your Fitzo account and fitness history from inside the app, or from{" "}
               <Link
                 href="/delete-account"
                 className="text-white underline hover:text-neutral-300"
@@ -326,7 +327,6 @@ export default function PrivacyPolicy() {
             <li>
               No payment or financial information — there are no in-app purchases
             </li>
-            <li>No third-party marketing or behavioural analytics trackers</li>
             <li>No photo library access, and no uploaded photos</li>
           </ul>
         </Section>
@@ -415,6 +415,11 @@ export default function PrivacyPolicy() {
                 "Sentry",
                 "Server error traces",
                 "Diagnosing crashes and failures",
+              ],
+              [
+                "PostHog (US cloud)",
+                "Pseudonymous app and account identifiers, app and device information, feature use, screen events, app error diagnostics, and AI usage metrics such as model, request duration, and token counts",
+                "Understanding how people use Fitzo, diagnosing app errors, and monitoring AI performance",
               ],
               [
                 "Food and exercise databases (FatSecret, USDA, Open Food Facts, API Ninjas, ExerciseDB, YouTube)",
